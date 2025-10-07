@@ -1,7 +1,7 @@
 # COMANDOS BÁSICOS DE GIT
 # Taller – Git & GitHub (flujo individual, sin ramas)
-Nombre:
-Matrícula:
+Nombre: Juan Manuel Martínez Camacho
+Matrícula: 2242041650
 
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
