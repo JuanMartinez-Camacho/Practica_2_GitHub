@@ -3,6 +3,7 @@
 Nombre: Juan Manuel Martínez Camacho
 Matrícula: 2242041650
 
+Desde visual studio
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
 ====================================================================
